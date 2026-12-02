@@ -1,0 +1,21 @@
+# Terraform downloaded providers
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Sensitive variable files
+*
+
+# Terraform plan files
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local configuration
+.terraformrc
+terraform.rc
+.env
